@@ -1,0 +1,17 @@
+{
+  "name": "patient-monitor",
+  "version": "1.0.0",
+  "description": "Remote Patient Monitoring System - Backend and Dashboard",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.22.2",
+    "mqtt": "^5.15.2",
+    "socket.io": "^4.8.3"
+  }
+}
